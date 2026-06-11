@@ -1,0 +1,8 @@
+path: /data/CuiTengPeng/yolo11/ultralytics-main/pet_0 # dataset root dir
+train: train # train images (relative to 'path') 4 images
+val: val # val images (relative to 'path') 4 images
+
+nc: 1
+
+names:
+  0: 'Tuta_absoluta'

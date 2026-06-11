@@ -1,0 +1,7 @@
+train: /data/CuiTengPeng/yolov7_tracker/tools/mot17/train.txt
+val: /data/CuiTengPeng/yolov7_tracker/tools/mot17/test.txt
+test: /data/CuiTengPeng/yolov7_tracker/tools/mot17/test.txt
+
+nc: 1
+
+names: ['pedestrain']
